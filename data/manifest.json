@@ -2,8 +2,8 @@
   "version": 1,
   "upstream": {
     "repository": "lionsoul2014/ip2region",
-    "revision": "f8b0792b0cd729f5b2593f690aeed225e49c1967",
-    "retrievedAt": "2026-10-23",
+    "revision": "f1781b7f9b7a17c96246433d83804404f0a22120",
+    "retrievedAt": "2026-11-28",
     "source": "upstream-download"
   },
   "fields": ["country_name", "region_name", "city_name", "isp", "country_code"],
@@ -15,16 +15,16 @@
     {
       "family": 4,
       "file": "ip2region_v4.xdb",
-      "bytes": 11122642,
-      "builtAt": "2026-10-14T02:11:07.000Z",
-      "sha256": "27ecba8c9a6d5e3b280aedbe7ee15c65372b179fbd0dad3845d8c608f2fcace1"
+      "bytes": 11123858,
+      "builtAt": "2026-11-24T06:15:17.000Z",
+      "sha256": "a29fb3e8b204dfdf45b9bc082e12845b5eaac18cd467849d2888baa9fde383c8"
     },
     {
       "family": 6,
       "file": "ip2region_v6.xdb",
-      "bytes": 37277813,
-      "builtAt": "2026-08-14T05:38:41.000Z",
-      "sha256": "939f6b46bd2b8bec3cf7c5ceb8ba782266ae9b1f35b5ba7916700dec0b7506ed"
+      "bytes": 37283761,
+      "builtAt": "2026-11-12T02:18:23.000Z",
+      "sha256": "1f0be1ffbbc3e4eeef10f354e01355f22f57ec649a496a17fd602539f3d384c1"
     }
   ]
 }
