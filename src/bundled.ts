@@ -1,5 +1,5 @@
 /** Generated from data/manifest.json; importing performs no file I/O. */
-export const bundledRevision = "f8b0792b0cd729f5b2593f690aeed225e49c1967";
+export const bundledRevision = "6a53f6acfca7c3a5bdaa953cd1745fc7dc6b920f";
 export const bundledMetadata = {
   id: "bundled-ip2region",
   dataVersion: `upstream:${bundledRevision}`,
@@ -11,11 +11,11 @@ export const bundledFiles = [
   {
     family: 4,
     url: new URL("../../data/ip2region_v4.xdb", import.meta.url),
-    sha256: "27ecba8c9a6d5e3b280aedbe7ee15c65372b179fbd0dad3845d8c608f2fcace1",
+    sha256: "6521281ff8f6a9c03559cf8b140fc7d7e884e1d56fb439cc3e32dc533c8aea4e",
   },
   {
     family: 6,
     url: new URL("../../data/ip2region_v6.xdb", import.meta.url),
-    sha256: "939f6b46bd2b8bec3cf7c5ceb8ba782266ae9b1f35b5ba7916700dec0b7506ed",
+    sha256: "ff19d609aed160428dc1070af2a9bcd1ddefbb2e74704086f6da701e4ef586f4",
   },
 ] as const;
