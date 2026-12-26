@@ -4,13 +4,13 @@
 
 Both unmodified files were downloaded from the pinned upstream revision below.
 
-Source: [lionsoul2014/ip2region](https://github.com/lionsoul2014/ip2region/tree/f8b0792b0cd729f5b2593f690aeed225e49c1967/data),
-revision `f8b0792b0cd729f5b2593f690aeed225e49c1967`, retrieved 2026-10-23.
+Source: [lionsoul2014/ip2region](https://github.com/lionsoul2014/ip2region/tree/6a53f6acfca7c3a5bdaa953cd1745fc7dc6b920f/data),
+revision `6a53f6acfca7c3a5bdaa953cd1745fc7dc6b920f`, retrieved 2026-12-26.
 
 | File             |      Bytes | Header build time (UTC)  | SHA-256                                                            |
 | ---------------- | ---------: | ------------------------ | ------------------------------------------------------------------ |
-| ip2region_v4.xdb | 11,122,642 | 2026-10-14T02:11:07.000Z | `27ecba8c9a6d5e3b280aedbe7ee15c65372b179fbd0dad3845d8c608f2fcace1` |
-| ip2region_v6.xdb | 37,277,813 | 2026-08-14T05:38:41.000Z | `939f6b46bd2b8bec3cf7c5ceb8ba782266ae9b1f35b5ba7916700dec0b7506ed` |
+| ip2region_v4.xdb | 11,124,956 | 2026-12-22T14:44:35.000Z | `6521281ff8f6a9c03559cf8b140fc7d7e884e1d56fb439cc3e32dc533c8aea4e` |
+| ip2region_v6.xdb | 37,283,723 | 2026-12-17T09:31:53.000Z | `ff19d609aed160428dc1070af2a9bcd1ddefbb2e74704086f6da701e4ef586f4` |
 
 License file SHA-256: `fe01f2f8fcaafac539154e6aa80b0b7f8af54e01dc4d52322f72971991c6280e`.
 <!-- bundled-data:end -->
